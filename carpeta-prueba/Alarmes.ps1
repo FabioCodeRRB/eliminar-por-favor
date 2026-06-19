@@ -28,7 +28,7 @@ if ($config.Ativo -ne "Sim") {
     Write-Output "Rotina desativada. Nada sera criado."
     exit
 }
-okasdfoa
+okasdfoagi asdas
 
 # SEMPRE APAGA OS ALARMES ANTIGOS
 Get-ScheduledTask | Where-Object {$_.Description -eq "Alarme Fabio"} | Unregister-ScheduledTask -Confirm:$false
