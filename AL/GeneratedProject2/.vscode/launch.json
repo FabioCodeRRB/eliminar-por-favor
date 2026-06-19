@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "AL: Generated Attach request",
+            "request": "attach",
+            "type": "al",
+            "server": "https://SRV-BC-EU.PROFAND.local",
+            "serverInstance": "BC_PRC_PRO_AD",
+            "authentication": "UserPassword",
+            "port": 30425,
+            "sessionId": 29361,
+            "breakOnNext": "WebClient",
+            "breakOnError": "ExcludeTry"
+        },
+        {
+            "name": "AL: Generated Snapshot request",
+            "request": "snapshotInitialize",
+            "type": "al",
+            "server": "https://SRV-BC-EU.PROFAND.local",
+            "serverInstance": "BC_PRC_PRO_AD",
+            "authentication": "UserPassword",
+            "port": 30425,
+            "sessionId": 29361,
+            "breakOnNext": "WebClient",
+            "executionContext": "DebugAndProfile"
+        }
+    ]
+}
