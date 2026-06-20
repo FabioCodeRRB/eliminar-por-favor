@@ -13,6 +13,8 @@ if (Test-Path $logFile) {
     Write-Output "O alarme ja disparou hoje. Nada sera criado."
     exit
 }
+--Alarme prcomentaario de teste_ aha
+
 
 # Verifica se o arquivo de configuração existe
 if (-Not (Test-Path $configPath)) {
